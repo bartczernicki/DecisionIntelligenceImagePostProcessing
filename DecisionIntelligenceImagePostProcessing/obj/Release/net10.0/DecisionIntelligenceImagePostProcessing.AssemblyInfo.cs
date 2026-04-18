@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DecisionIntelligenceImagePostProcessing")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1be3a1ff89f79c399f3a46e102905144c34b209")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84b89b7143c1b5777b89b9a960d6ede6a25976a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("DecisionIntelligenceImagePostProcessing")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DecisionIntelligenceImagePostProcessing")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
