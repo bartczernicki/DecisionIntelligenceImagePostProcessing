@@ -14,7 +14,7 @@ internal sealed record BrandingOptions(
     public const string BrandingText = "DecisionIntelligenceBook.ai";
 
     private const int DefaultBottomOffsetPx = 24;
-    private const float DefaultFontScaleRatio = 0.024f;
+    private const float DefaultFontScaleRatio = 0.02f;
     private const float DefaultMinFontSizePx = 12f;
     private const float DefaultMaxFontSizePx = 180f;
 

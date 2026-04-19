@@ -10,7 +10,7 @@ internal sealed class ImageProcessor
         ".jpg",
         ".jpeg",
     };
-    private static readonly SKColor BrandingTextColor = new(36, 36, 36, 191); // Slightly darker off-black at 75% opacity.
+    private static readonly SKColor BrandingTextColor = new(28, 28, 28, 191); // Slightly darker off-black at 75% opacity.
 
     private readonly BrandingOptions _options;
 
